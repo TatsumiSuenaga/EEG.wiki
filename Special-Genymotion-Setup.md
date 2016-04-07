@@ -7,7 +7,7 @@ However, for developers that do not have an android phone or would like to work 
 - Next download a virtual phone with an API suitable for the application (API 18 - 23, but to be honest 21 or 22 would be best for testing).
 
 ## Step 2: Setup Genymotion with ARM Translator 
-- Go download the [ARM Translator](http://www.mirrorcreator.com/files/0ZIO8PME/Genymotion-ARM-Translation_v1.1.zip_links)) and keep it in zip format.
+- Go download the [ARM Translator](http://www.mirrorcreator.com/files/0ZIO8PME/Genymotion-ARM-Translation_v1.1.zip_links) and keep it in zip format.
 - Next open up your virtual phone you created with Genymotion.
 - Drag the translator zip onto the virtual phone screen.
 - A popup will show up and tell you that 'file transfer' is occurring.
