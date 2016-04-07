@@ -18,4 +18,4 @@ However, for developers that do not have an android phone or would like to work 
 ## Step 3: Optional(?) GApps Download
 Not sure if this is necessary since I have been able to test our application without it, and downloading it gives me a popup telling me it didn't install correctly every time I try to use our app...
 But if you insist that you want this, try to track down the correct GApps zip file for your virtual phone's API.
-This [page](https://gist.github.com/wbroek/9321145) will go over this (and the ARM stuff too lol).# 
+This [page](https://gist.github.com/wbroek/9321145) will go over this (and the ARM stuff too lol). 
